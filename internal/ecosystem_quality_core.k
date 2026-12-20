@@ -1,4 +1,4 @@
-namespace core;
+namespace ecosystem_quality_core;
 
 import std;
 
