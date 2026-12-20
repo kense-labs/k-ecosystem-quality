@@ -1,6 +1,6 @@
 # k-ecosystem-quality
 
-K1995 · 发布质量门槛 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1995 · 发布质量门槛 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 生态发布质量总门槛评估器，强制审计、测试、双界 TLC 验证、消费者安装与零逃生舱 (escape_hatches == 0) 五项全绿。
 
@@ -11,7 +11,7 @@ K1995 · 发布质量门槛 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ecosystem_quality;`：
 
 ```sh
-k add kense-labs/k-ecosystem-quality --version "^0.1.0"
+k add kense-labs/k-ecosystem-quality --version "^0.1.1"
 k lock
 k audit
 ```
