@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 生态发布质量总门槛评估器，强制审计、测试、双界 TLC 验证、消费者安装与零逃生舱 (escape_hatches == 0) 五项全绿。",
+  "domain": "测试/TLC/消费者安装与逃生舱计数共 16 组发布质量门槛验证。",
+  "mutant": [
+    "    if escape_hatches != 0 {",
+    "    if escape_hatches > 1 {"
+  ]
+}
